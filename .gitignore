@@ -1,0 +1,9 @@
+# Class files, if the source is ever compiled by hand rather than through build.sh
+*.class
+
+# Editor / OS noise
+*~
+*.swp
+.DS_Store
+.idea/
+.vscode/
